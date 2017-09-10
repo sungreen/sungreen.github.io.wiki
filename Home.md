@@ -1,2 +1,2 @@
 Welcome to the sungreen.github.io wiki!
-show [sungreen.github.io](https://sungreen.github.io)
+show [veterbot on sungreen.github.io](https://sungreen.github.io/projects/veterbot/veterbot.html)
